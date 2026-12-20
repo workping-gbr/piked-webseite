@@ -19,7 +19,7 @@
       von: von,
       handy: /Mobi|Android|iPhone/i.test(navigator.userAgent)
     });
-    var ziel = 'https://rhbozjgtheqnqjlsdkmz.supabase.co/functions/v1/zaehler';
+    var ziel = 'https://ztqlpjvrwvutuiysdyrz.supabase.co/functions/v1/zaehler';
     if (navigator.sendBeacon) navigator.sendBeacon(ziel, new Blob([daten], { type: 'text/plain' }));
     else fetch(ziel, { method: 'POST', body: daten, keepalive: true, headers: { 'Content-Type': 'text/plain' } });
   } catch (e) { /* Zähler darf die Seite nie stören */ }

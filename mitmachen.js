@@ -3,7 +3,7 @@
 // Vorschau (nicht auf piked.app, z. B. auf dem Mac): es wird nichts gesendet.
 (function () {
   'use strict';
-  var ADRESSE = 'https://rhbozjgtheqnqjlsdkmz.supabase.co/functions/v1/warteliste';
+  var ADRESSE = 'https://ztqlpjvrwvutuiysdyrz.supabase.co/functions/v1/warteliste';
   var VORSCHAU = !/(^|\.)piked\.app$/.test(location.hostname);
   var T = {
     de: {

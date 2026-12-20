@@ -830,7 +830,7 @@ schreiben(
   </main>
   <script>
   (function () {
-    var ADRESSE = 'https://rhbozjgtheqnqjlsdkmz.supabase.co/functions/v1/warteliste';
+    var ADRESSE = 'https://ztqlpjvrwvutuiysdyrz.supabase.co/functions/v1/warteliste';
     var p = new URLSearchParams(location.search);
     var en = p.get('l') === 'en';
     var T = en ? {
