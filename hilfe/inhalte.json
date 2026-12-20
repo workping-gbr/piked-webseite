@@ -190,7 +190,7 @@
    "status": "ok",
    "de": {
     "titel": "Karte & Gewässer finden",
-    "was": "Die Karte zeigt Seen, Flüsse und Kanäle aus OpenStreetMap, wahlweise als Satellitenbild. In 14 Ländern sind die Gewässer fest in der App und auch ohne Netz da.",
+    "was": "Die Karte zeigt Seen, Flüsse und Kanäle aus OpenStreetMap, wahlweise als Satellitenbild. In 13 Ländern sind die Gewässer fest in der App und auch ohne Netz da.",
     "schritte": [
      "Tippe unten auf „Karte“.",
      "Mit dem Standort-Knopf springst du zu dir.",
@@ -202,7 +202,7 @@
    },
    "en": {
     "titel": "Map & finding waters",
-    "was": "The map shows lakes, rivers and canals from OpenStreetMap, optionally as a satellite image. In 14 countries the waters are built into the app and work offline.",
+    "was": "The map shows lakes, rivers and canals from OpenStreetMap, optionally as a satellite image. In 13 countries the waters are built into the app and work offline.",
     "schritte": [
      "Tap “Map” at the bottom.",
      "The location button takes you to where you are.",
@@ -886,7 +886,7 @@
    "status": "ok",
    "de": {
     "titel": "Einstellungen und Heimatland",
-    "was": "Sprache (11 Sprachen), Einheiten (cm/Zoll, kg/lb, °C/°F), Design, Rotlicht und dein Heimatland. Gewässer im Heimatland sind kostenlos, alle 14 Länder mit PikeD Pro.",
+    "was": "Sprache (10 Sprachen), Einheiten (cm/Zoll, kg/lb, °C/°F), Design, Rotlicht und dein Heimatland. Gewässer im Heimatland sind kostenlos, alle 13 Länder mit PikeD Pro.",
     "schritte": [
      "Mehr → Einstellungen.",
      "Das Heimatland kannst du einmal ändern."
@@ -895,7 +895,7 @@
    },
    "en": {
     "titel": "Settings and home country",
-    "was": "Language (11 languages), units (cm/in, kg/lb, °C/°F), design, red light and your home country. Waters in your home country are free, all 14 countries with PikeD Pro.",
+    "was": "Language (10 languages), units (cm/in, kg/lb, °C/°F), design, red light and your home country. Waters in your home country are free, all 13 countries with PikeD Pro.",
     "schritte": [
      "More → Settings.",
      "You can change the home country once."
@@ -931,12 +931,12 @@
      {
       "status": "ok",
       "de": {
-       "funktion": "Gewässer in allen 14 Ländern",
+       "funktion": "Gewässer in allen 13 Ländern",
        "frei": "–",
        "pro": "✓"
       },
       "en": {
-       "funktion": "Waters in all 14 countries",
+       "funktion": "Waters in all 13 countries",
        "frei": "–",
        "pro": "✓"
       }
@@ -1245,11 +1245,11 @@
    ],
    "de": {
     "f": "In welchen Ländern gibt es Gewässer?",
-    "a": "Fest in der App sind die Gewässer von Deutschland, Österreich, der Schweiz, Frankreich, Italien, Kroatien, Slowenien, Tschechien, Polen, der Slowakei, Ungarn, Großbritannien, Irland und Rumänien. Dein Heimatland ist kostenlos, alle 14 Länder gibt es mit PikeD Pro. Anderswo lädt PikeD Gewässer aus OpenStreetMap nach."
+    "a": "Fest in der App sind die Gewässer von Deutschland, Österreich, der Schweiz, Frankreich, Italien, Kroatien, Slowenien, Tschechien, Polen, der Slowakei, Ungarn, Großbritannien und Irland. Dein Heimatland ist kostenlos, alle 13 Länder gibt es mit PikeD Pro. Anderswo lädt PikeD Gewässer aus OpenStreetMap nach."
    },
    "en": {
     "f": "Which countries have waters?",
-    "a": "Built into the app are the waters of Germany, Austria, Switzerland, France, Italy, Croatia, Slovenia, Czechia, Poland, Slovakia, Hungary, Great Britain, Ireland and Romania. Your home country is free, all 14 countries come with PikeD Pro. Elsewhere PikeD loads waters from OpenStreetMap."
+    "a": "Built into the app are the waters of Germany, Austria, Switzerland, France, Italy, Croatia, Slovenia, Czechia, Poland, Slovakia, Hungary, Great Britain and Ireland. Your home country is free, all 13 countries come with PikeD Pro. Elsewhere PikeD loads waters from OpenStreetMap."
    }
   },
   {
@@ -1293,11 +1293,11 @@
    ],
    "de": {
     "f": "In welchen Sprachen gibt es PikeD?",
-    "a": "In 11 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Polnisch, Tschechisch, Slowakisch, Slowenisch, Ungarisch, Kroatisch und Rumänisch."
+    "a": "In 10 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Polnisch, Tschechisch, Slowakisch, Slowenisch, Ungarisch und Kroatisch."
    },
    "en": {
     "f": "Which languages does PikeD support?",
-    "a": "11 languages: German, English, French, Italian, Polish, Czech, Slovak, Slovenian, Hungarian, Croatian and Romanian."
+    "a": "10 languages: German, English, French, Italian, Polish, Czech, Slovak, Slovenian, Hungarian and Croatian."
    }
   },
   {
@@ -1385,11 +1385,11 @@
    "links": [],
    "de": {
     "f": "Funktioniert PikeD ohne Netz?",
-    "a": "Ja. Fänge, Fotos, Touren, Fangbuch, Spots, Scheine und die Gewässer der 14 Länder gehen ohne Netz. Fehlendes Wetter holt PikeD nach, sobald du wieder Netz hast."
+    "a": "Ja. Fänge, Fotos, Touren, Fangbuch, Spots, Scheine und die Gewässer der 13 Länder gehen ohne Netz. Fehlendes Wetter holt PikeD nach, sobald du wieder Netz hast."
    },
    "en": {
     "f": "Does PikeD work offline?",
-    "a": "Yes. Catches, photos, trips, catch log, spots, permits and the waters of the 14 countries work without signal. PikeD fetches missing weather as soon as you are back online."
+    "a": "Yes. Catches, photos, trips, catch log, spots, permits and the waters of the 13 countries work without signal. PikeD fetches missing weather as soon as you are back online."
    }
   },
   {
@@ -1671,11 +1671,11 @@
    ],
    "de": {
     "f": "Was ist das Heimatland?",
-    "a": "Gewässer in deinem Heimatland sind kostenlos, alle 14 Länder gibt es mit PikeD Pro. PikeD erkennt das Heimatland aus deinem iPhone; einmal kannst du es in den Einstellungen ändern. Fänge eintragen geht überall."
+    "a": "Gewässer in deinem Heimatland sind kostenlos, alle 13 Länder gibt es mit PikeD Pro. PikeD erkennt das Heimatland aus deinem iPhone; einmal kannst du es in den Einstellungen ändern. Fänge eintragen geht überall."
    },
    "en": {
     "f": "What is the home country?",
-    "a": "Waters in your home country are free, all 14 countries come with PikeD Pro. PikeD detects the home country from your iPhone; you can change it once in the settings. Logging catches works everywhere."
+    "a": "Waters in your home country are free, all 13 countries come with PikeD Pro. PikeD detects the home country from your iPhone; you can change it once in the settings. Logging catches works everywhere."
    }
   },
   {

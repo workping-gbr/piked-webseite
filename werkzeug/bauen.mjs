@@ -247,7 +247,7 @@ const START = {
     slogan: ['Dein Revier.', 'Deine Köder.', 'Dein nächster Drill.'],
     text: 'Hecht, Zander, Barsch und Wels: PikeD sagt dir, wann es sich lohnt, welcher Köder passt und was das Wasser gerade macht. Fänge trägst du in Sekunden ein, deine Spots bleiben auf deinem Handy.',
     knoepfe: [['#mitmachen', 'Jetzt Testangler werden'], ['#tour', 'Funktionen ansehen']],
-    eckdaten: [['14', 'Länder mit Gewässern, offline'], ['11', 'Sprachen'], ['16', 'Bundesländer mit Schonzeiten']],
+    eckdaten: [['13', 'Länder mit Gewässern, offline'], ['10', 'Sprachen'], ['16', 'Bundesländer mit Schonzeiten']],
 
     geheim: {
       titel: 'Deine Spots bleiben geheim.',
@@ -274,7 +274,7 @@ const START = {
       text: 'Nur fürs Raubfischangeln, ohne Ballast. In der Reihenfolge, in der du es brauchst: vom Planen bis zum Rückblick.',
       phasen: [
         { id: 'vorher', foto: 'bilder/karte.jpg', wann: 'Vorher', titel: 'Planen, wohin es geht.', bild: ['Gewässer-Karte', 'Seen, Flüsse und Kanäle'], punkte: [
-          ['Gewässer-Karte.', 'Seen, Flüsse und Kanäle in 14 Ländern auf der Satellitenkarte, auch ohne Netz. Eigene Spots, Fotos und Navigation dazu.'],
+          ['Gewässer-Karte.', 'Seen, Flüsse und Kanäle in 13 Ländern auf der Satellitenkarte, auch ohne Netz. Eigene Spots, Fotos und Navigation dazu.'],
           ['Planer mit Wetter.', 'Angeltage planen, mit Beißindex, Luftdruck und Wind für den Tag – und einer Erinnerung am Abend vorher.'],
           ['Packliste und Scheine.', 'Zum Abhaken, mit eigenen Vorlagen fürs Ufer oder Boot, und eine Erinnerung, bevor dein Angelschein abläuft.'],
         ] },
@@ -334,7 +334,7 @@ const START = {
         ['Sind meine Spots geschützt?', 'Ja. Spots und genaue Standorte verlassen dein Handy nie – außer in deiner privaten Cloud-Sicherung, an die nur du kommst. Crews und die freiwillige anonyme Statistik sehen höchstens den Namen des Gewässers.'],
         ['Wo liegen meine Daten?', 'Alles, was du einträgst, liegt auf deinem Handy. Nur wenn du ein Konto nutzt (Crews, Cloud-Sicherung) oder die anonyme Statistik einschaltest, kommt etwas auf unseren Server: Supabase in einem Rechenzentrum in Frankfurt (Deutschland, EU).'],
         ['Was kostet PikeD?', 'PikeD ist kostenlos – Fänge, Touren, Karte, Wetter und Schonzeiten ohne Abo. PikeD Pro kostet 49,99 € im Jahr oder 5,99 € im Monat, jeweils mit 1 Monat gratis. Testangler bekommen PikeD Pro ab dem Start ein Jahr kostenlos, Gründer von der Warteliste den Gründerpreis von 39,99 € im Jahr. Während der Testphase ist alles frei.'],
-        ['Funktioniert PikeD ohne Netz?', 'Ja. Fänge, Fotos, Touren, Fangbuch, Spots und Scheine gehen ohne Netz, und die Gewässer von 14 Ländern sind in der App. Fehlendes Wetter lädt PikeD nach, sobald du wieder Netz hast.'],
+        ['Funktioniert PikeD ohne Netz?', 'Ja. Fänge, Fotos, Touren, Fangbuch, Spots und Scheine gehen ohne Netz, und die Gewässer von 13 Ländern sind in der App. Fehlendes Wetter lädt PikeD nach, sobald du wieder Netz hast.'],
         ['Wie lösche ich mein Konto?', 'In der App unter Mehr → Konto → „Konto löschen“. Dein Konto und alles, was daran hängt, wird sofort vom Server gelöscht – auch Cloud-Sicherungen und in Crews Geteiltes. Auf deinem Handy bleibt alles erhalten.'],
       ],
     },
@@ -369,7 +369,7 @@ const START = {
     slogan: ['Your water.', 'Your lures.', 'Your next fish.'],
     text: 'Pike, zander, perch and catfish: PikeD tells you when it is worth going, which lure fits and what the water is doing right now. You log catches in seconds, and your spots stay on your phone.',
     knoepfe: [['#mitmachen', 'Become a test angler'], ['#tour', 'See the features']],
-    eckdaten: [['14', 'countries with waters, offline'], ['11', 'languages'], ['16', 'German states with closed seasons']],
+    eckdaten: [['13', 'countries with waters, offline'], ['10', 'languages'], ['16', 'German states with closed seasons']],
 
     geheim: {
       titel: 'Your spots stay secret.',
@@ -396,7 +396,7 @@ const START = {
       text: 'Only for predator fishing, no clutter. In the order you need it: from planning to looking back.',
       phasen: [
         { id: 'vorher', foto: 'bilder/karte.jpg', wann: 'Before', titel: 'Plan where to go.', bild: ['Water map', 'lakes, rivers and canals'], punkte: [
-          ['Water map.', 'Lakes, rivers and canals in 14 countries on the satellite map, even offline. With your own spots, photos and navigation.'],
+          ['Water map.', 'Lakes, rivers and canals in 13 countries on the satellite map, even offline. With your own spots, photos and navigation.'],
           ['Planner with weather.', 'Plan fishing days with bite index, air pressure and wind for the day – and a reminder the evening before.'],
           ['Packing list and permits.', 'Tick it off, with your own templates for bank or boat, and a reminder before your fishing permit expires.'],
         ] },
@@ -456,7 +456,7 @@ const START = {
         ['Are my spots protected?', 'Yes. Spots and exact locations never leave your phone – except in your private cloud backup, which only you can access. Crews and the optional anonymous statistics see at most the name of the water.'],
         ['Where is my data stored?', 'Everything you enter is stored on your phone. Only if you use an account (crews, cloud backup) or turn on the anonymous statistics does anything reach our server: Supabase in a data centre in Frankfurt (Germany, EU).'],
         ['What does PikeD cost?', 'PikeD is free – catches, trips, map, weather and closed seasons without a subscription. PikeD Pro costs €49.99 a year or €5.99 a month, each with 1 month free. Test anglers get PikeD Pro free for one year from the launch, founders from the waiting list the founder price of €39.99 a year. During the test phase everything is free.'],
-        ['Does PikeD work offline?', 'Yes. Catches, photos, trips, catch log, spots and permits work without signal, and the waters of 14 countries are inside the app. PikeD fetches missing weather as soon as you are back online.'],
+        ['Does PikeD work offline?', 'Yes. Catches, photos, trips, catch log, spots and permits work without signal, and the waters of 13 countries are inside the app. PikeD fetches missing weather as soon as you are back online.'],
         ['How do I delete my account?', 'In the app under More → Account → “Delete account”. Your account and everything linked to it is deleted from the server immediately – including cloud backups and anything shared in crews. Everything on your phone stays.'],
       ],
     },
@@ -694,7 +694,7 @@ const PREISE = {
       ['Köderbox', 'bis 20 Köder', 'unbegrenzt + Statistik nach Farbe und Größe'],
       ['Wasser', 'Hochwasser-Lage', 'Wasserstand, Strömung, Fließgeschwindigkeit, Wassertemperatur, Satellit'],
       ['Wetter', '7 Tage, Luftdruck 24 Std.', '14 Tage, Luftdruck 3 Tage, Wind aufs Ufer'],
-      ['Gewässer-Karte', 'dein Heimatland + Grenzgewässer', 'alle 14 Länder'],
+      ['Gewässer-Karte', 'dein Heimatland + Grenzgewässer', 'alle 13 Länder'],
       ['Touren mit Strecke', 'Strecke der letzten 30 Tage', 'alle Touren für immer'],
       ['Fangbuch', 'alle Fänge, Details 30 Tage', 'alle Details + ausführliche Statistik'],
       ['Fangfoto', 'ohne Selbstauslöser, mit Wasserzeichen', 'Selbstauslöser, ohne Wasserzeichen, Foto-Schutz'],
@@ -702,7 +702,7 @@ const PREISE = {
       ['Hinweise', 'Gewitter und Sturm', 'Luftdruck-Umschwung, Regen, Sonnenzeiten'],
       ['Crews', 'beitreten, 3 Fänge im Monat teilen', 'gründen, unbegrenzt teilen'],
       ['Sicherung', 'als Datei', 'automatische Cloud-Sicherung'],
-      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Rotlicht, Köder-Lexikon, 11 Sprachen', '✓'],
+      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Rotlicht, Köder-Lexikon, 10 Sprachen', '✓'],
     ],
     stand: 'Stand November 2026 – die genaue Aufteilung kann sich bis zum Start noch leicht ändern.',
   },
@@ -717,7 +717,7 @@ const PREISE = {
       ['Lure box', 'up to 20 lures', 'unlimited + statistics by colour and size'],
       ['Water', 'flood situation', 'water level, current, flow speed, water temperature, satellite'],
       ['Weather', '7 days, pressure 24 h', '14 days, pressure 3 days, wind onto the bank'],
-      ['Water map', 'your home country + border waters', 'all 14 countries'],
+      ['Water map', 'your home country + border waters', 'all 13 countries'],
       ['Trips with route', 'route of the last 30 days', 'all trips forever'],
       ['Catch log', 'all catches, details 30 days', 'all details + detailed statistics'],
       ['Catch photo', 'no self-timer, with watermark', 'self-timer, no watermark, photo protection'],
@@ -725,7 +725,7 @@ const PREISE = {
       ['Alerts', 'thunderstorm and gale', 'pressure change, rain, sun times'],
       ['Crews', 'join, share 3 catches a month', 'start crews, share without limit'],
       ['Backup', 'as a file', 'automatic cloud backup'],
-      ['Always free', 'log catches, closed-season warning, red light, lure guide, 11 languages', '✓'],
+      ['Always free', 'log catches, closed-season warning, red light, lure guide, 10 languages', '✓'],
     ],
     stand: 'As of November 2026 – the exact split may still change slightly before the launch.',
   },
