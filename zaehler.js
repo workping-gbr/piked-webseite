@@ -1,6 +1,6 @@
 /* PikeD-Besucherzähler (wie CarpD): ohne Cookies, ohne Speichern auf dem Gerät. Schickt beim Öffnen einer Seite einmal:
    Seite, Seitensprache, Browsersprache, Herkunft (utm_source/utm_medium/kanal), verweisende Domain, Handy ja/nein.
-   Nur auf piked.app (nicht in der Vorschau). Server: Supabase-Funktion „zaehler“ (EU, Irland). Siehe Datenschutz. */
+   Nur auf piked.app (nicht in der Vorschau). Server: Supabase-Funktion „zaehler“ (EU, Frankfurt). Siehe Datenschutz. */
 (function () {
   'use strict';
   if (!/(^|\.)piked\.app$/.test(location.hostname) || navigator.webdriver) return;

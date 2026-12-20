@@ -38,7 +38,7 @@ const SPRACHE = {
       id: 'assistent',
       titel: 'Hilfe-Assistentin „Frag PikeD“ und Vorlesen',
       absaetze: [
-        'Auf piked.app/hilfe beantwortet die KI-Assistentin Kim Fragen zu PikeD – nur aus unseren Hilfe-Texten. Deine Frage und die letzten Nachrichten des Gesprächs schicken wir über unseren Server (Supabase, Irland) an Anthropic PBC (USA), das KI-Modell Claude erzeugt die Antwort. Anthropic verwendet die Inhalte nicht zum Training und löscht sie nach kurzer Zeit. Für die Übermittlung in die USA gilt das EU-US Data Privacy Framework, zusätzlich die Standardvertragsklauseln.',
+        'Auf piked.app/hilfe beantwortet die KI-Assistentin Kim Fragen zu PikeD – nur aus unseren Hilfe-Texten. Deine Frage und die letzten Nachrichten des Gesprächs schicken wir über unseren Server (Supabase, Frankfurt) an Anthropic PBC (USA), das KI-Modell Claude erzeugt die Antwort. Anthropic verwendet die Inhalte nicht zum Training und löscht sie nach kurzer Zeit. Für die Übermittlung in die USA gilt das EU-US Data Privacy Framework, zusätzlich die Standardvertragsklauseln.',
         'Wir speichern die Frage selbst, die Sprache und ob sie beantwortet wurde – ohne IP-Adresse und ohne Namen –, um die Hilfe zu verbessern, und löschen sie nach 365 Tagen. Gegen Missbrauch zählen wir Fragen pro Tag mit einer Prüfsumme aus IP-Adresse und einem geheimen Wert, die täglich wechselt. Bitte tipp keine persönlichen Daten ein.',
         'Vorlesen: Tippst du auf den Lautsprecher, wird die Antwort von Google Cloud Text-to-Speech (Google Ireland / Google LLC, USA) gesprochen; übertragen wird nur der Antworttext. Klappt das nicht, liest dein Gerät selbst vor. Sprichst du eine Frage ein, übernimmt die Spracherkennung deines Browsers (z. B. Apple oder Google) die Umwandlung – wir bekommen nur den Text.',
         'Rechtsgrundlage ist unser berechtigtes Interesse an einer guten Hilfe (Art. 6 Abs. 1 lit. f DSGVO). Die Nutzung ist freiwillig – alle Antworten stehen auch in der Hilfe zum Nachlesen.',
@@ -48,7 +48,7 @@ const SPRACHE = {
       id: 'besucher',
       titel: 'Besucherzähler (ohne Cookies)',
       absaetze: [
-        'Beim Öffnen einer Seite schickt piked.app einmal an unseren Server (Supabase, Irland): welche Seite, die Seitensprache, die Browsersprache, woher du kamst (z. B. „instagram“ aus dem Link oder die verweisende Domain) und ob du ein Handy nutzt. Dazu speichern wir eine Prüfsumme aus IP-Adresse, Browser, Tag und einem geheimen Wert – sie wechselt jeden Tag und dient nur dazu, Besucher pro Tag nicht doppelt zu zählen. Die IP-Adresse selbst speichern wir nicht, Cookies oder Speicher auf deinem Gerät verwenden wir nicht.',
+        'Beim Öffnen einer Seite schickt piked.app einmal an unseren Server (Supabase, Frankfurt): welche Seite, die Seitensprache, die Browsersprache, woher du kamst (z. B. „instagram“ aus dem Link oder die verweisende Domain) und ob du ein Handy nutzt. Dazu speichern wir eine Prüfsumme aus IP-Adresse, Browser, Tag und einem geheimen Wert – sie wechselt jeden Tag und dient nur dazu, Besucher pro Tag nicht doppelt zu zählen. Die IP-Adresse selbst speichern wir nicht, Cookies oder Speicher auf deinem Gerät verwenden wir nicht.',
         'Rechtsgrundlage ist unser berechtigtes Interesse zu verstehen, wie viele Besucher kommen und welche Werbung wirkt (Art. 6 Abs. 1 lit. f DSGVO). Die Daten löschen wir nach 14 Monaten.',
       ],
     },
@@ -64,7 +64,7 @@ const SPRACHE = {
       titel: 'Testangler und Warteliste (Gründerpreis)',
       absaetze: [
         'Über die Formulare auf dieser Webseite kannst du dich als Testangler oder für den Gründerpreis eintragen. Wir speichern deine E-Mail-Adresse, freiwillig deinen Vornamen, die Sprache, woher du kamst (z. B. „instagram“ aus dem Link), Zeitpunkt der Anmeldung, der Bestätigung und deiner Einwilligung. Nach der Bestätigung vergeben wir eine Gründer-Nummer und einen Gründer-Code (z. B. PIKE-7K2M9Q).',
-        'Die Daten liegen bei Supabase (Rechenzentrum in Irland, EU). Die Mails verschicken wir über unser Postfach app@piked.app bei IONOS SE (Montabaur) bzw. über Mailjet (Sinch, Paris, EU). Wir verwenden die Daten nur, um dir zur Testphase, zum Start von PikeD und zu deinem Gründerpreis zu schreiben, und um dich in der App als Gründer zu erkennen – über deine bestätigte Login-E-Mail oder den Gründer-Code. Dann speichern wir die Verbindung deines Kontos mit dem Eintrag.',
+        'Die Daten liegen bei Supabase (Rechenzentrum in Frankfurt, Deutschland, EU). Die Mails verschicken wir über unser Postfach app@piked.app bei IONOS SE (Montabaur) bzw. über Mailjet (Sinch, Paris, EU). Wir verwenden die Daten nur, um dir zur Testphase, zum Start von PikeD und zu deinem Gründerpreis zu schreiben, und um dich in der App als Gründer zu erkennen – über deine bestätigte Login-E-Mail oder den Gründer-Code. Dann speichern wir die Verbindung deines Kontos mit dem Eintrag.',
         'Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du mit dem Häkchen und dem Bestätigungslink gibst (Double-Opt-in). Du kannst sie jederzeit über den Abmelde-Link in jeder Mail oder an info@piked.app widerrufen – dann löschen wir den Eintrag. Unbestätigte Anmeldungen löschen wir nach 30 Tagen automatisch. Zum Schutz vor Missbrauch merkt sich der Server kurzzeitig (höchstens 1 Stunde, nur im Arbeitsspeicher), wie oft sich eine Internet-Adresse angemeldet hat.',
       ],
     },
@@ -90,7 +90,7 @@ const SPRACHE = {
       id: 'assistent',
       titel: 'Help assistant “Ask PikeD” and read-aloud',
       absaetze: [
-        'On piked.app/hilfe the AI assistant Kim answers questions about PikeD – only from our help texts. We send your question and the last messages of the conversation via our server (Supabase, Ireland) to Anthropic PBC (USA); the AI model Claude creates the answer. Anthropic does not use the content for training and deletes it after a short time. Transfers to the USA are covered by the EU-US Data Privacy Framework and the standard contractual clauses.',
+        'On piked.app/hilfe the AI assistant Kim answers questions about PikeD – only from our help texts. We send your question and the last messages of the conversation via our server (Supabase, Frankfurt) to Anthropic PBC (USA); the AI model Claude creates the answer. Anthropic does not use the content for training and deletes it after a short time. Transfers to the USA are covered by the EU-US Data Privacy Framework and the standard contractual clauses.',
         'We store the question itself, the language and whether it was answered – without IP address and without names – to improve the help, and delete it after 365 days. To prevent abuse we count questions per day using a checksum of the IP address and a secret value that changes daily. Please do not type in personal data.',
         'Read-aloud: if you tap the speaker, the answer is spoken by Google Cloud Text-to-Speech (Google Ireland / Google LLC, USA); only the answer text is transmitted. If that fails, your device reads it out itself. If you speak a question, your browser’s speech recognition (e.g. Apple or Google) converts it – we only receive the text.',
         'The legal basis is our legitimate interest in good help (Art. 6(1)(f) GDPR). Use is voluntary – all answers can also be read in the help.',
@@ -100,7 +100,7 @@ const SPRACHE = {
       id: 'besucher',
       titel: 'Visitor counter (no cookies)',
       absaetze: [
-        'When a page opens, piked.app sends once to our server (Supabase, Ireland): which page, the page language, the browser language, where you came from (e.g. “instagram” from the link or the referring domain) and whether you use a phone. We also store a checksum of IP address, browser, day and a secret value – it changes every day and only serves to count visitors per day once. We do not store the IP address itself and use no cookies or storage on your device.',
+        'When a page opens, piked.app sends once to our server (Supabase, Frankfurt): which page, the page language, the browser language, where you came from (e.g. “instagram” from the link or the referring domain) and whether you use a phone. We also store a checksum of IP address, browser, day and a secret value – it changes every day and only serves to count visitors per day once. We do not store the IP address itself and use no cookies or storage on your device.',
         'The legal basis is our legitimate interest in understanding how many visitors come and which advertising works (Art. 6(1)(f) GDPR). We delete the data after 14 months.',
       ],
     },
@@ -116,7 +116,7 @@ const SPRACHE = {
       titel: 'Test anglers and waiting list (founder price)',
       absaetze: [
         'With the forms on this website you can sign up as a test angler or for the founder price. We store your email address, optionally your first name, the language, where you came from (e.g. “instagram” from the link), and the time of sign-up, confirmation and consent. After confirmation we assign a founder number and a founder code (e.g. PIKE-7K2M9Q).',
-        'The data is stored at Supabase (data centre in Ireland, EU). We send emails via our mailbox app@piked.app at IONOS SE (Montabaur, Germany) or via Mailjet (Sinch, Paris, EU). We only use the data to write to you about the test phase, the launch of PikeD and your founder price, and to recognise you as a founder in the app – via your confirmed login email or the founder code. We then store the link between your account and the entry.',
+        'The data is stored at Supabase (data centre in Frankfurt, Germany, EU). We send emails via our mailbox app@piked.app at IONOS SE (Montabaur, Germany) or via Mailjet (Sinch, Paris, EU). We only use the data to write to you about the test phase, the launch of PikeD and your founder price, and to recognise you as a founder in the app – via your confirmed login email or the founder code. We then store the link between your account and the entry.',
         'The legal basis is your consent (Art. 6(1)(a) GDPR), which you give with the tick box and the confirmation link (double opt-in). You can withdraw it at any time via the unsubscribe link in every email or at info@piked.app – we then delete the entry. We delete unconfirmed sign-ups automatically after 30 days. To prevent abuse the server briefly remembers (at most 1 hour, in memory only) how often an internet address has signed up.',
       ],
     },
@@ -265,7 +265,7 @@ const START = {
       versprechen: [
         ['Teilen mit Zeitversatz', 'Fänge erst nach Tour-Ende oder 3, 7 oder 14 Tage später zeigen, wenn du längst woanders stehst.'],
         ['Keine Werbung, kein Tracking', 'Keine Werbe-Netzwerke, kein Verkauf von Daten. Auch nicht auf dieser Webseite.'],
-        ['Server in der EU', 'Nur wenn du freiwillig ein Konto nutzt, liegen Daten bei uns – in Irland. Konto löschen löscht alles, sofort.'],
+        ['Server in der EU', 'Nur wenn du freiwillig ein Konto nutzt, liegen Daten bei uns – in Frankfurt (Deutschland). Konto löschen löscht alles, sofort.'],
       ],
     },
 
@@ -332,7 +332,7 @@ const START = {
       titel: 'Gute Fragen.',
       liste: [
         ['Sind meine Spots geschützt?', 'Ja. Spots und genaue Standorte verlassen dein Handy nie – außer in deiner privaten Cloud-Sicherung, an die nur du kommst. Crews und die freiwillige anonyme Statistik sehen höchstens den Namen des Gewässers.'],
-        ['Wo liegen meine Daten?', 'Alles, was du einträgst, liegt auf deinem Handy. Nur wenn du ein Konto nutzt (Crews, Cloud-Sicherung) oder die anonyme Statistik einschaltest, kommt etwas auf unseren Server: Supabase in einem Rechenzentrum in Irland (EU).'],
+        ['Wo liegen meine Daten?', 'Alles, was du einträgst, liegt auf deinem Handy. Nur wenn du ein Konto nutzt (Crews, Cloud-Sicherung) oder die anonyme Statistik einschaltest, kommt etwas auf unseren Server: Supabase in einem Rechenzentrum in Frankfurt (Deutschland, EU).'],
         ['Was kostet PikeD?', 'PikeD ist kostenlos – Fänge, Touren, Karte, Wetter und Schonzeiten ohne Abo. PikeD Pro kostet 49,99 € im Jahr oder 5,99 € im Monat, jeweils mit 1 Monat gratis. Testangler bekommen PikeD Pro ab dem Start ein Jahr kostenlos, Gründer von der Warteliste den Gründerpreis von 39,99 € im Jahr. Während der Testphase ist alles frei.'],
         ['Funktioniert PikeD ohne Netz?', 'Ja. Fänge, Fotos, Touren, Fangbuch, Spots und Scheine gehen ohne Netz, und die Gewässer von 13 Ländern sind in der App. Fehlendes Wetter lädt PikeD nach, sobald du wieder Netz hast.'],
         ['Wie lösche ich mein Konto?', 'In der App unter Mehr → Konto → „Konto löschen“. Dein Konto und alles, was daran hängt, wird sofort vom Server gelöscht – auch Cloud-Sicherungen und in Crews Geteiltes. Auf deinem Handy bleibt alles erhalten.'],
@@ -387,7 +387,7 @@ const START = {
       versprechen: [
         ['Share with a delay', 'Show catches only after the trip or 3, 7 or 14 days later, when you are long gone.'],
         ['No ads, no tracking', 'No ad networks, no selling of data. Not on this website either.'],
-        ['Servers in the EU', 'Only if you choose to use an account is data stored with us – in Ireland. Deleting your account deletes everything, immediately.'],
+        ['Servers in the EU', 'Only if you choose to use an account is data stored with us – in Frankfurt (Germany). Deleting your account deletes everything, immediately.'],
       ],
     },
 
@@ -454,7 +454,7 @@ const START = {
       titel: 'Good questions.',
       liste: [
         ['Are my spots protected?', 'Yes. Spots and exact locations never leave your phone – except in your private cloud backup, which only you can access. Crews and the optional anonymous statistics see at most the name of the water.'],
-        ['Where is my data stored?', 'Everything you enter is stored on your phone. Only if you use an account (crews, cloud backup) or turn on the anonymous statistics does anything reach our server: Supabase in a data centre in Ireland (EU).'],
+        ['Where is my data stored?', 'Everything you enter is stored on your phone. Only if you use an account (crews, cloud backup) or turn on the anonymous statistics does anything reach our server: Supabase in a data centre in Frankfurt (Germany, EU).'],
         ['What does PikeD cost?', 'PikeD is free – catches, trips, map, weather and closed seasons without a subscription. PikeD Pro costs €49.99 a year or €5.99 a month, each with 1 month free. Test anglers get PikeD Pro free for one year from the launch, founders from the waiting list the founder price of €39.99 a year. During the test phase everything is free.'],
         ['Does PikeD work offline?', 'Yes. Catches, photos, trips, catch log, spots and permits work without signal, and the waters of 13 countries are inside the app. PikeD fetches missing weather as soon as you are back online.'],
         ['How do I delete my account?', 'In the app under More → Account → “Delete account”. Your account and everything linked to it is deleted from the server immediately – including cloud backups and anything shared in crews. Everything on your phone stays.'],
