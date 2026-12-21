@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Einladung in eine PikeD-Crew</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ein Kumpel lädt dich in seine Crew bei PikeD ein – der App für Raubfisch- und Spinnfischer.">
+  <meta property="og:title" content="Einladung in eine PikeD-Crew · Invitation to a PikeD crew">
+  <meta property="og:description" content="PikeD – die App für Raubfischangler. Fänge und Chat mit deiner Crew, Spots bleiben geheim.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PikeD">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/stil.css">
+  <!-- Crew-Einladung (21.12.2026, wie CarpD): Die App verschickt https://piked.app/beitreten#CODE. Hat man PikeD, öffnet
+       das iPhone direkt die App (/.well-known/apple-app-site-association) – diese Seite sieht nur, wer PikeD noch nicht hat
+       (oder in einem Browser landet). Der Code steht hinter dem # und geht darum nie an einen Server, auch nicht an den
+       Besucherzähler (der schickt nur den Pfad). Sprache nach dem Browser (DE/EN). Skript als eigene Datei (keine
+       eingebauten Skripte – passt zu einer strengen Content-Security-Policy). -->
+</head>
+<body>
+  <header class="leiste">
+    <div class="breite">
+      <a class="marke" href="/"><img src="/logo.svg" alt="" width="36" height="36"><span>Pike<span class="d">D</span></span></a>
+    </div>
+  </header>
+  <main class="text">
+    <h1 data-t="titel">Du bist in eine Crew eingeladen</h1>
+    <p data-t="intro">Ein Kumpel lädt dich in seine Crew bei PikeD ein – der App für Raubfisch- und Spinnfischer. In der Crew seht ihr eure Fänge, plant gemeinsame Angeltage und schreibt euch im Chat. Spots bleiben geheim.</p>
+
+    <div id="mit-code" class="kachel" hidden>
+      <p data-t="codeLabel">Dein Einladungs-Code</p>
+      <p><strong id="code" class="einladung-code"></strong></p>
+      <p>
+        <a class="knopf" id="oeffnen" href="piked://beitreten" data-t="oeffnen">In PikeD öffnen</a>
+        <button class="knopf rand" type="button" id="kopieren" data-t="kopieren">Code kopieren</button>
+      </p>
+      <p data-t="gueltig">Der Code gilt 7 Tage.</p>
+    </div>
+    <div id="ohne-code" class="kachel" hidden data-t="ohneCode">In diesem Link steht kein Code. Lass dir vom Chef der Crew einen neuen schicken – ein Code gilt 7 Tage.</div>
+
+    <h2 data-t="schritteTitel">So trittst du bei</h2>
+    <ol>
+      <li data-t="schritt1">PikeD installieren und öffnen</li>
+      <li data-t="schritt2">Mit Apple, Google oder deiner E-Mail anmelden und einen Spitznamen wählen</li>
+      <li data-t="schritt3">Diesen Link noch einmal antippen – oder in PikeD unter Mehr → Meine Crews → Mit Code beitreten den Code eingeben</li>
+    </ol>
+
+    <div id="vor-start" class="kachel" hidden>
+      <p data-t="vorStart">PikeD startet am 01.05.2027 im App Store. Trag dich jetzt in die Warteliste ein – bis zum Start kommst du auch als Testangler hinein (solange Plätze frei sind).</p>
+      <p><a class="knopf" href="/warteliste.html" data-t="warteliste">Zur Warteliste</a></p>
+    </div>
+    <p id="nach-start" hidden><a class="knopf" href="https://apps.apple.com/app/id6832190484" data-t="appStore">Im App Store laden</a></p>
+  </main>
+  <footer>
+    <div class="breite">
+      <span><strong>Tight Lines!</strong> · <a href="/">piked.app</a></span>
+      <span><a href="/impressum.html" data-t="impressum">Impressum</a> · <a href="/datenschutz.html" data-t="datenschutz">Datenschutz</a></span>
+    </div>
+  </footer>
+  <script src="/beitreten/beitreten.js"></script>
+  <script src="/zaehler.js" defer></script>
+</body>
+</html>

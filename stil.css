@@ -200,3 +200,8 @@ footer a { color: var(--nebentext); }
   .kacheln { grid-template-columns: 1fr; }
   .leiste nav { gap: 14px; }
 }
+
+/* Crew-Einladung (beitreten/) */
+main.text .kachel { margin: 18px 0; }
+main.text .kachel .knopf { margin: 4px 8px 4px 0; }
+.einladung-code { font-family: var(--marke); font-size: 34px; letter-spacing: 0.04em; color: var(--akzent-hell); }
