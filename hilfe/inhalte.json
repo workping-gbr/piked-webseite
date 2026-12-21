@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28",
+ "version": "2026-12-21",
  "kontakt": "info@piked.app",
  "hinweis": "Zentrale Hilfe-Texte für piked.app/hilfe (und später die App). Nur Einträge mit status \"ok\" werden angezeigt und vom Assistenten benutzt.",
  "bereiche": [
@@ -275,7 +275,7 @@
     "titel": "Spotbuch",
     "was": "Im Spotbuch merkst du dir deine Stellen: Kante, Krautfeld, Tiefe, Notiz. Fänge in der Nähe werden dem Spot automatisch zugeordnet.",
     "schritte": [
-     "Mehr → Spotbuch öffnen.",
+     "Heute → Vorbereiten → Spotbuch öffnen.",
      "„Neuer Spot“ antippen und den Ort auf der Karte wählen.",
      "Merkmale wie Kante oder Kraut antippen, Tiefe und Notiz eintragen."
     ],
@@ -285,11 +285,38 @@
     "titel": "Spot book",
     "was": "In the spot book you save your places: drop-off, weed bed, depth, notes. Catches nearby are linked to the spot automatically.",
     "schritte": [
-     "Open More → Spot book.",
+     "Open Today → Get ready → Spot book.",
      "Tap “New spot” and choose the place on the map.",
      "Tap features like drop-off or weed, add depth and a note."
     ],
     "tipp": "Spots never leave your phone – not even in your crew."
+   }
+  },
+  {
+   "id": "gps-zahlen",
+   "bereich": "karte",
+   "status": "ok",
+   "de": {
+    "titel": "GPS-Zahlen vom Echolot übernehmen",
+    "was": "Du kannst die GPS-Zahlen von Echolot oder Kartenplotter abtippen oder mit der Kamera lesen lassen. Das Foto wird nur auf deinem Handy gelesen und gleich wieder gelöscht.",
+    "schritte": [
+     "Heute → Vorbereiten → Spotbuch → „Spot anlegen“.",
+     "Tippe auf „GPS-Zahlen eintragen“ und dann auf „Zahlen scannen“.",
+     "Halte die Zahlen in den Rahmen und tippe auf den runden Knopf.",
+     "Vergleiche die Zahlen mit der Anzeige und tippe auf „Punkt auf die Karte setzen“."
+    ],
+    "tipp": "Das Scannen geht ohne Netz."
+   },
+   "en": {
+    "titel": "Use GPS numbers from your fish finder",
+    "was": "You can type in the GPS numbers from a fish finder or chart plotter, or let the camera read them. The photo is only read on your phone and deleted straight away.",
+    "schritte": [
+     "Today → Get ready → Spot book, then add a spot.",
+     "Open the field for GPS numbers and tap “Scan numbers”.",
+     "Hold the numbers inside the frame and tap the round button.",
+     "Compare the numbers with the display, then place the point on the map."
+    ],
+    "tipp": "Scanning works offline."
    }
   },
   {
@@ -365,6 +392,31 @@
      "Tap the daily forecast to expand it."
     ],
     "tipp": "Under More → Notifications PikeD warns you about thunderstorms and gales."
+   }
+  },
+  {
+   "id": "radar",
+   "bereich": "wetter",
+   "status": "ok",
+   "de": {
+    "titel": "Regenradar und Regen-Warnung",
+    "was": "Das Regenradar zeigt auf der Karte, wo es gerade regnet und wohin der Regen zieht. Die Regen-Warnung meldet sich während einer Tour, auch wenn PikeD geschlossen ist. Beides gehört zu PikeD Pro.",
+    "schritte": [
+     "Auf „Heute“ beim Wetter auf „Radar ansehen“ tippen oder das Radar auf der Karte einschalten.",
+     "Für die Warnung: Mehr → Benachrichtigungen → „Regen-Warnung“ einschalten.",
+     "Tour starten – ab dann passt PikeD auf."
+    ],
+    "tipp": "Die Regen-Warnung ist am Anfang ausgeschaltet."
+   },
+   "en": {
+    "titel": "Rain radar and rain warning",
+    "was": "The rain radar shows on the map where it is raining and where the rain is moving. The rain warning alerts you during a trip, even when PikeD is closed. Both are part of PikeD Pro.",
+    "schritte": [
+     "On “Today”, tap “View radar” in the weather card, or switch the radar on in the map.",
+     "For the warning: More → Notifications → switch on “Rain warning”.",
+     "Start a trip – from then on PikeD keeps watch."
+    ],
+    "tipp": "The rain warning is off by default."
    }
   },
   {
@@ -694,7 +746,7 @@
     "titel": "Schonzeiten und Mindestmaße",
     "was": "Für alle 16 Bundesländer, nach den Verordnungen. Du kannst eigene Regeln für dein Gewässer eintragen.",
     "schritte": [
-     "Mehr → Schonzeiten.",
+     "Heute → Vorbereiten → Schonzeiten.",
      "Dein Bundesland wählen (★).",
      "Einen Fisch antippen, um eine eigene Regel einzutragen."
     ],
@@ -704,7 +756,7 @@
     "titel": "Closed seasons and minimum sizes",
     "was": "For all 16 German states, according to the regulations. You can enter your own rules for your water.",
     "schritte": [
-     "More → Closed seasons.",
+     "Today → Get ready → Closed seasons.",
      "Choose your state (★).",
      "Tap a fish to enter your own rule."
     ],
@@ -719,7 +771,7 @@
     "titel": "Planer",
     "was": "Plane Angeltage mit Wetter, Beißindex und Köder-Tipp für den Tag und einer Erinnerung am Abend vorher.",
     "schritte": [
-     "Mehr → Planer → „Angeltag planen“.",
+     "Heute → Vorbereiten → Planer → „Angeltag planen“.",
      "Gewässer, Tag und Uhrzeit wählen."
     ],
     "tipp": "Kostenlos 1 geplanter Angeltag, mit Pro beliebig viele und Erinnerungen."
@@ -728,7 +780,7 @@
     "titel": "Planner",
     "was": "Plan fishing days with weather, bite index and lure tip for the day and a reminder the evening before.",
     "schritte": [
-     "More → Planner → “Plan fishing day”.",
+     "Today → Get ready → Planner → “Plan fishing day”.",
      "Choose water, day and time."
     ],
     "tipp": "Free: 1 planned fishing day; with Pro as many as you like plus reminders."
@@ -742,7 +794,7 @@
     "titel": "Packliste",
     "was": "Packliste zum Abhaken, mit eigenen Sachen und Vorlagen für Ufer oder Boot.",
     "schritte": [
-     "Mehr → Packliste.",
+     "Heute → Vorbereiten → Packliste.",
      "Sachen auswählen, dann beim Packen abhaken.",
      "Als Vorlage speichern."
     ],
@@ -752,7 +804,7 @@
     "titel": "Packing list",
     "was": "Packing list to tick off, with your own items and templates for bank or boat.",
     "schritte": [
-     "More → Packing list.",
+     "Today → Get ready → Packing list.",
      "Select items, then tick them off while packing.",
      "Save as template."
     ],
@@ -767,7 +819,7 @@
     "titel": "Meine Scheine",
     "was": "Fischereischein und Erlaubnisscheine mit Foto – für die Kontrolle am Wasser, mit Erinnerung vor Ablauf (Pro).",
     "schritte": [
-     "Mehr → Meine Scheine → „Schein hinzufügen“.",
+     "Heute → Vorbereiten → Meine Scheine → „Schein hinzufügen“.",
      "Foto, Art, Nummer und „gültig bis“ eintragen."
     ],
     "tipp": "Das Foto öffnet sich groß für die Kontrolle."
@@ -776,7 +828,7 @@
     "titel": "My permits",
     "was": "Fishing licence and permits with photo – for inspections at the water, with a reminder before they expire (Pro).",
     "schritte": [
-     "More → My permits → “Add permit”.",
+     "Today → Get ready → My licences → “Add permit”.",
      "Enter photo, type, number and “valid until”."
     ],
     "tipp": "The photo opens full screen for inspections."
@@ -791,7 +843,7 @@
     "was": "Geschlossene Gruppen mit bis zu 20 Anglern. Fänge teilen, Tight Lines geben, Angeltage zeigen. Beitreten ist kostenlos, eine Crew gründen geht mit PikeD Pro.",
     "schritte": [
      "Konto anlegen (Mehr → Konto).",
-     "Mehr → Meine Crews → gründen oder mit Code beitreten.",
+     "Heute → Vorbereiten → Meine Crews → gründen oder mit Code beitreten.",
      "In der Fang-Ansicht „In Crew teilen“ – sofort, nach Tour-Ende oder 3, 7, 14 Tage später."
     ],
     "tipp": "Die Crew sieht nie deinen Spot und nie deinen Köder."
@@ -801,10 +853,35 @@
     "was": "Closed groups of up to 20 anglers. Share catches, give Tight Lines, show fishing days. Joining is free; starting a crew needs PikeD Pro.",
     "schritte": [
      "Create an account (More → Account).",
-     "More → My crews → start or join with a code.",
+     "Today → Get ready → My crews → start or join with a code.",
      "In the catch view “Share in crew” – now, after the trip or 3, 7, 14 days later."
     ],
     "tipp": "The crew never sees your spot and never your lure."
+   }
+  },
+  {
+   "id": "crew-chat",
+   "bereich": "crews",
+   "status": "ok",
+   "de": {
+    "titel": "Crew-Chat",
+    "was": "Jede Crew hat einen eigenen Chat, nur mit Text. Lesen können ihn nur die Mitglieder. Nachrichten werden nach 12 Monaten gelöscht.",
+    "schritte": [
+     "Tippe oben auf den Chat-Knopf. Er erscheint, sobald du in einer Crew bist, und zeigt neue Nachrichten als Zahl.",
+     "Schreib deine Nachricht und tippe auf „Senden“.",
+     "Eine Nachricht lange drücken: löschen oder melden."
+    ],
+    "tipp": "In mehreren Crews öffnet der Knopf zuerst die Liste deiner Chats."
+   },
+   "en": {
+    "titel": "Crew chat",
+    "was": "Every crew has its own text-only chat. Only its members can read it. Messages are deleted after 12 months.",
+    "schritte": [
+     "Tap the chat button at the top. It appears once you are in a crew and shows the number of new messages.",
+     "Write your message and send it.",
+     "Press and hold a message to delete or report it."
+    ],
+    "tipp": "If you are in several crews, the button opens your list of chats first."
    }
   },
   {
@@ -901,6 +978,31 @@
      "You can change the home country once."
     ],
     "tipp": "During the test phase you can “view as free”."
+   }
+  },
+  {
+   "id": "widgets",
+   "bereich": "konto",
+   "status": "ok",
+   "de": {
+    "titel": "Widgets auf dem Startbildschirm",
+    "was": "„PikeD Heute“ zeigt Beißindex, Luftdruck, Wind und Sonne, mit PikeD Pro auch die Wassertemperatur. „PikeD Crew“ zeigt neue Fänge und Nachrichten deiner Crew.",
+    "schritte": [
+     "Öffne PikeD einmal, damit das Widget Daten hat.",
+     "Lange auf eine freie Stelle des Startbildschirms drücken, dann „Bearbeiten“ → „Widget hinzufügen“.",
+     "Nach „PikeD“ suchen, Größe wählen und hinzufügen."
+    ],
+    "tipp": "„PikeD Heute“ rückt etwa einen Tag lang von selbst weiter. Danach PikeD einmal öffnen."
+   },
+   "en": {
+    "titel": "Home screen widgets",
+    "was": "“PikeD Heute” (today) shows bite index, pressure, wind and sun, and with PikeD Pro the water temperature. “PikeD Crew” shows new catches and messages from your crew.",
+    "schritte": [
+     "Open PikeD once so the widget has data.",
+     "Press and hold an empty spot on your home screen, then “Edit” → “Add Widget”.",
+     "Search for “PikeD”, choose a size and add it."
+    ],
+    "tipp": "The today widget moves on by itself for about a day. After that, open PikeD once."
    }
   }
  ],
@@ -1525,11 +1627,11 @@
    "links": [],
    "de": {
     "f": "Was ist die anonyme Statistik?",
-    "a": "Wenn du zustimmst, schickt PikeD deine Fänge ohne Spot und ohne Namen an unseren Server – nur Art, Länge, Köderart und das Gewässer. Daraus entstehen später Auswertungen für alle. Ausschalten geht jederzeit unter Mehr → Statistik teilen."
+    "a": "Wenn du zustimmst, schickt PikeD deine Fänge ohne Spot und ohne Namen an unseren Server – nur Art, Länge, Köderart und das Gewässer. Dazu kommen selbst gemessene Wassertemperaturen und je Tour-Stunde die Bedingungen und die Zahl der Fänge, nie deine Strecke. Daraus entstehen später Auswertungen für alle. Ausschalten geht jederzeit unter Mehr → Privatsphäre."
    },
    "en": {
     "f": "What are the anonymous statistics?",
-    "a": "If you agree, PikeD sends your catches without spot and name to our server – only species, length, lure type and the water. Later this gives insights for everyone. You can switch it off at any time under More → Share statistics."
+    "a": "If you agree, PikeD sends your catches without spot and name to our server – only species, length, lure type and the water. It also sends water temperatures you measured yourself and, for each hour of a trip, the conditions and the number of catches, never your route. Later this gives insights for everyone. You can switch it off at any time under More → Privacy."
    }
   },
   {
