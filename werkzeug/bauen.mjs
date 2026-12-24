@@ -275,13 +275,15 @@ const START = {
       phasen: [
         { id: 'vorher', foto: 'bilder/karte.jpg', wann: 'Vorher', titel: 'Planen, wohin es geht.', bild: ['Gewässer-Karte', 'Seen, Flüsse und Kanäle'], punkte: [
           ['Gewässer-Karte.', 'Seen, Flüsse und Kanäle in 14 Ländern auf der Satellitenkarte, auch ohne Netz. Eigene Spots, Fotos und Navigation dazu.'],
-          ['Planer mit Wetter.', 'Angeltage planen, mit Beißindex, Luftdruck und Wind für den Tag – und einer Erinnerung am Abend vorher.'],
+          ['Planer mit Wetter.', 'Angeltage im Kalender planen, mit Beißindex, Luftdruck und Wind für den Tag – und einer Erinnerung am Abend vorher.'],
           ['Packliste und Scheine.', 'Zum Abhaken, mit eigenen Vorlagen fürs Ufer oder Boot, und eine Erinnerung, bevor dein Angelschein abläuft.'],
+          ['Spots und GPS-Zahlen.', 'Spots mit Tiefe, Kanten und Kraut. Miss den Punkt direkt am Wasser oder halte GPS-Zahlen vor die Kamera – PikeD liest sie ohne Netz. Mit Kompass und Navigation findest du wieder hin.'],
         ] },
         { id: 'am-wasser', foto: 'bilder/heute.jpg', wann: 'Am Wasser', titel: 'Wann lohnt es sich?', bild: ['Heute', 'Wetter, Luftdruck, Beißindex'], punkte: [
           ['Beißindex je Fischart.', 'Für Hecht, Zander, Barsch, Wels und mehr – aus Wassertemperatur, Tageszeit, Licht, Wind und Luftdruck. Mit der besten Zeit der nächsten 24 Stunden.'],
           ['Luftdruck und Wind.', 'Trend über 3 Stunden, 24 Stunden und 3 Tage, Wind mit Richtung – und ob er auf dein Ufer drückt.'],
-          ['Tour mit Strecke.', 'Starte eine Tour, PikeD zeichnet deinen Weg am Ufer auf. Fänge landen automatisch an der richtigen Stelle.'],
+          ['Tour mit Strecke.', 'Bist du am Wasser, startest du die Tour mit einem Tipp. PikeD zeichnet deinen Weg am Ufer auf, Fänge landen automatisch an der richtigen Stelle.'],
+          ['Regenradar und Regen-Warnung.', 'Das Radar auf der Karte zeigt, was gerade heranzieht. Während der Tour warnt dich PikeD auf Wunsch etwa 30 Minuten vor dem Regen – auch wenn die App zu ist.'],
         ] },
         { id: 'wasser', foto: 'bilder/wasser.jpg', wann: 'Das Wasser lesen', titel: 'Was macht das Wasser?', neu: true, bild: ['Pegel & Satellit', 'Wasserstand, Strömung, Trübung'], punkte: [
           ['Pegel und Hochwasser.', 'Wasserstand, Abfluss und Trend an deinem Fluss, dazu die offizielle Hochwasser-Lage.'],
@@ -295,26 +297,27 @@ const START = {
         ] },
         { id: 'fang', foto: 'bilder/fang.jpg', wann: 'Beim Fang', titel: 'Foto, Art, Köder – fertig.', bild: ['Fang eintragen', 'Foto, Art, Länge, Köder'], punkte: [
           ['Fang in Sekunden.', 'Art, Länge und Köder antippen. Zeit, Ort, Gewässer, Wetter und Wassertemperatur speichert PikeD von selbst.'],
-          ['Fangfoto mit Selbstauslöser.', 'Countdown mit Piepton und Serienbild, danach suchst du dir das beste Foto aus.'],
+          ['Fangfotos mit Selbstauslöser.', 'Countdown mit Piepton und Serienbild, danach suchst du dir das beste Foto aus. Bis zu 10 Fotos je Fang.'],
           ['Schonzeit-Warnung.', 'Für alle 16 Bundesländer: PikeD warnt dich, wenn ein Fisch geschont ist oder unter dem Mindestmaß liegt.'],
         ] },
         { id: 'danach', foto: 'bilder/fangbuch.jpg', wann: 'Danach', titel: 'Sehen, was wirklich fängt.', bild: ['Fangbuch', 'Statistik und Jahresrückblick'], punkte: [
           ['Fangbuch und Statistik.', 'Fänge nach Art, Köder, Uhrzeit, Luftdruck, Wassertemperatur und Gewässer – und „Was fängt gerade?“.'],
-          ['Der Beißindex lernt.', 'Aus deinen eigenen Touren lernt PikeD, welches Wetter bei dir wirklich zählt.'],
-          ['Jahresrückblick.', 'Dein Raubfischjahr als Bild zum Teilen – ohne Orte.'],
+          ['Der Beißindex lernt.', 'Aus deinen Touren lernt PikeD, welches Wetter bei dir wirklich zählt. Wenn du magst, auch anonym aus den Touren anderer Angler – ganz ohne Orte.'],
+          ['Rekorde und Rückblick.', 'PikeD meldet jeden neuen Rekord. Fang und Tour teilst du als Bild, dein Raubfischjahr im Jahresrückblick – immer ohne Orte.'],
         ] },
       ],
     },
 
     nacht: {
       titel: 'Gemacht fürs Wasser.',
-      text: 'Rotlicht-Modus: die ganze App in Rot auf Schwarz, damit du in der Dämmerung und nachts nicht geblendet wirst. Auf Wunsch schaltet PikeD bei Sonnenuntergang von selbst um.',
+      text: 'Nachtlicht: die ganze App in Rot, Grün oder Bernstein auf Schwarz, damit du in der Dämmerung und nachts nicht geblendet wirst. Auf Wunsch schaltet PikeD bei Sonnenuntergang von selbst um. Tagsüber wählst du dunkel oder hell.',
       probier: 'Probier es hier auf der Seite aus',
       an: 'Rotlicht ist an. Noch mal tippen zum Ausschalten.',
       punkte: [
         ['Große Knöpfe', 'Für nasse Hände, Handschuhe und wenig Tippen.'],
         ['Ohne Netz', 'Fänge, Touren, Spots und Karte gehen offline. Fehlendes Wetter holt PikeD später nach.'],
-        ['Warnungen', 'Bei Gewitter, Sturm und Wetterumschwung meldet sich die App.'],
+        ['Warnungen', 'Bei Gewitter, Sturm und Wetterumschwung meldet sich die App. Mit Pro auch vor Regen, wenn der Wind auf dein Ufer dreht und wenn eine gute Beißzeit kommt.'],
+        ['Widgets', 'Beißindex, Luftdruck und Wind auf dem Home-Bildschirm und dem Sperrbildschirm – und die neuesten Fänge und Nachrichten deiner Crew.'],
       ],
     },
 
@@ -323,8 +326,8 @@ const START = {
       text: 'Geschlossene Gruppen mit bis zu 20 Anglern. Was darin geteilt wird, sieht niemand sonst. Nichts ist öffentlich.',
       punkte: [
         ['Fänge teilen, Tight Lines geben', 'Foto, Art, Länge, Gewicht und Gewässer – nie dein Spot und nie dein Köder.'],
-        ['Wer ist wann am Wasser?', 'Angeltage in der Crew zeigen und zusammen losziehen.'],
-        ['Einladen nur per Code', 'Chef und Admins laden ein. Melden und Blockieren geht jederzeit.'],
+        ['Crew-Chat und Angeltage', 'Schreibt euch im Crew-Chat, zeigt eure Angeltage und zieht zusammen los.'],
+        ['Einladen per Code oder Link', 'Chef und Admins laden ein. Melden und Blockieren geht jederzeit – bei Fängen und im Chat.'],
       ],
     },
 
@@ -397,13 +400,15 @@ const START = {
       phasen: [
         { id: 'vorher', foto: 'bilder/karte.jpg', wann: 'Before', titel: 'Plan where to go.', bild: ['Water map', 'lakes, rivers and canals'], punkte: [
           ['Water map.', 'Lakes, rivers and canals in 14 countries on the satellite map, even offline. With your own spots, photos and navigation.'],
-          ['Planner with weather.', 'Plan fishing days with bite index, air pressure and wind for the day – and a reminder the evening before.'],
+          ['Planner with weather.', 'Plan fishing days in the calendar with bite index, air pressure and wind for the day – and a reminder the evening before.'],
           ['Packing list and permits.', 'Tick it off, with your own templates for bank or boat, and a reminder before your fishing permit expires.'],
+          ['Spots and GPS numbers.', 'Spots with depth, drop-offs and weed. Measure the point right at the water or hold GPS numbers up to the camera – PikeD reads them offline. Compass and navigation take you back there.'],
         ] },
         { id: 'am-wasser', foto: 'bilder/heute.jpg', wann: 'At the water', titel: 'Is it worth going?', bild: ['Today', 'weather, pressure, bite index'], punkte: [
           ['Bite index per species.', 'For pike, zander, perch, catfish and more – from water temperature, time of day, light, wind and air pressure. With the best time of the next 24 hours.'],
           ['Air pressure and wind.', 'Trend over 3 hours, 24 hours and 3 days, wind with direction – and whether it blows onto your bank.'],
-          ['Trip with route.', 'Start a trip and PikeD records your way along the bank. Catches land in the right place automatically.'],
+          ['Trip with route.', 'At the water you start a trip with one tap. PikeD records your way along the bank, and catches land in the right place automatically.'],
+          ['Rain radar and rain alert.', 'The radar on the map shows what is moving in. During a trip PikeD can warn you about 30 minutes before the rain – even when the app is closed.'],
         ] },
         { id: 'wasser', foto: 'bilder/wasser.jpg', wann: 'Reading the water', titel: 'What is the water doing?', neu: true, bild: ['Gauges & satellite', 'level, current, clarity'], punkte: [
           ['River levels and floods.', 'Water level, discharge and trend on your river, plus the official flood situation.'],
@@ -417,26 +422,27 @@ const START = {
         ] },
         { id: 'fang', foto: 'bilder/fang.jpg', wann: 'When you catch', titel: 'Photo, species, lure – done.', bild: ['Log a catch', 'photo, species, length, lure'], punkte: [
           ['Catch in seconds.', 'Tap species, length and lure. PikeD saves time, place, water, weather and water temperature by itself.'],
-          ['Catch photo with self-timer.', 'Countdown with beep and burst mode, then you pick the best photo.'],
+          ['Catch photos with self-timer.', 'Countdown with beep and burst mode, then you pick the best photo. Up to 10 photos per catch.'],
           ['Closed-season warning.', 'For all 16 German states: PikeD warns you when a fish is protected or below the minimum size.'],
         ] },
         { id: 'danach', foto: 'bilder/fangbuch.jpg', wann: 'Afterwards', titel: 'See what really catches.', bild: ['Catch log', 'statistics and year in review'], punkte: [
           ['Catch log and statistics.', 'Catches by species, lure, time, air pressure, water temperature and water – and “What is catching now?”.'],
-          ['The bite index learns.', 'From your own trips PikeD learns which weather really matters for you.'],
-          ['Year in review.', 'Your predator year as a picture to share – without places.'],
+          ['The bite index learns.', 'From your trips PikeD learns which weather really matters for you. If you like, also anonymously from other anglers’ trips – without any places.'],
+          ['Records and review.', 'PikeD tells you about every new record. Share a catch or a trip as a picture, and your predator year in the year in review – always without places.'],
         ] },
       ],
     },
 
     nacht: {
       titel: 'Made for the water.',
-      text: 'Red-light mode: the whole app in red on black, so you are not dazzled at dusk and at night. If you like, PikeD switches automatically at sunset.',
+      text: 'Night light: the whole app in red, green or amber on black, so you are not dazzled at dusk and at night. If you like, PikeD switches automatically at sunset. By day you choose dark or light.',
       probier: 'Try it here on this page',
       an: 'Red light is on. Tap again to switch it off.',
       punkte: [
         ['Big buttons', 'For wet hands, gloves and little tapping.'],
         ['Offline', 'Catches, trips, spots and map work without signal. PikeD fetches missing weather later.'],
-        ['Warnings', 'The app alerts you to thunderstorms, gales and weather changes.'],
+        ['Warnings', 'The app alerts you to thunderstorms, gales and weather changes. With Pro also before rain, when the wind turns onto your bank and when a good bite time is coming.'],
+        ['Widgets', 'Bite index, air pressure and wind on your home screen and lock screen – and the latest catches and messages from your crew.'],
       ],
     },
 
@@ -445,8 +451,8 @@ const START = {
       text: 'Closed groups of up to 20 anglers. What is shared there, nobody else sees. Nothing is public.',
       punkte: [
         ['Share catches, give Tight Lines', 'Photo, species, length, weight and water – never your spot and never your lure.'],
-        ['Who is at the water when?', 'Show fishing days in your crew and head out together.'],
-        ['Invite by code only', 'The chief and admins invite. Reporting and blocking work at any time.'],
+        ['Crew chat and fishing days', 'Chat in your crew, show your fishing days and head out together.'],
+        ['Invite by code or link', 'The chief and admins invite. Reporting and blocking work at any time – for catches and in the chat.'],
       ],
     },
 
@@ -693,18 +699,20 @@ const PREISE = {
       ['Köder-Tipp', 'Köderart', 'Farbe, Größe, Führung + passende Köder aus deiner Box'],
       ['Köderbox', 'bis 20 Köder', 'unbegrenzt + Statistik nach Farbe und Größe'],
       ['Wasser', 'Hochwasser-Lage', 'Wasserstand, Strömung, Fließgeschwindigkeit, Wassertemperatur, Satellit'],
-      ['Wetter', '7 Tage, Luftdruck 24 Std.', '14 Tage, Luftdruck 3 Tage, Wind aufs Ufer'],
+      ['Wetter', '7 Tage, Luftdruck 24 Std.', '14 Tage, Luftdruck 3 Tage, Regen 2 Std., Windverlauf, Wind aufs Ufer'],
+      ['Regenradar', '–', 'Radar auf der Karte + Regen-Warnung während der Tour'],
+      ['Widgets', 'Beißindex, Luftdruck, Wind, Crew', '+ Wassertemperatur, Luftdruck 3 Tage'],
       ['Gewässer-Karte', 'dein Heimatland + Grenzgewässer', 'alle 14 Länder'],
       ['Touren mit Strecke', 'Strecke der letzten 30 Tage', 'alle Touren für immer'],
       ['Fangbuch', 'alle Fänge, Details 30 Tage', 'alle Details + ausführliche Statistik'],
       ['Fangfoto', 'ohne Selbstauslöser, mit Wasserzeichen', 'Selbstauslöser, ohne Wasserzeichen, Foto-Schutz'],
-      ['Planen', '3 Spots, 1 Angeltag, 1 Schein, 1 Packlisten-Vorlage', 'unbegrenzt + Erinnerungen'],
-      ['Hinweise', 'Gewitter und Sturm', 'Luftdruck-Umschwung, Regen, Sonnenzeiten'],
-      ['Crews', 'beitreten, 3 Fänge im Monat teilen', 'gründen, unbegrenzt teilen'],
+      ['Planen', 'Kalender, 3 Spots, 1 Angeltag, 1 Schein, 1 Packlisten-Vorlage', 'unbegrenzt + Erinnerungen'],
+      ['Hinweise', 'Gewitter und Sturm', 'Luftdruck-Umschwung, Regen, Wind aufs Ufer, beste Beißzeit, Sonnenzeiten'],
+      ['Crews', 'beitreten, Crew-Chat, 3 Fänge im Monat teilen', 'gründen, unbegrenzt teilen'],
       ['Sicherung', 'als Datei', 'automatische Cloud-Sicherung'],
-      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Rotlicht, Köder-Lexikon, 11 Sprachen', '✓'],
+      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Nachtlicht, GPS-Zahlen scannen, Köder-Lexikon, 11 Sprachen', '✓'],
     ],
-    stand: 'Stand November 2026 – die genaue Aufteilung kann sich bis zum Start noch leicht ändern.',
+    stand: 'Stand Dezember 2026 – die genaue Aufteilung kann sich bis zum Start noch leicht ändern.',
   },
   en: {
     datei: 'prices.html', titel: 'Free or PikeD Pro?', seitenTitel: 'Pricing – PikeD free or Pro',
@@ -716,18 +724,20 @@ const PREISE = {
       ['Lure tip', 'lure type', 'colour, size, retrieve + matching lures from your box'],
       ['Lure box', 'up to 20 lures', 'unlimited + statistics by colour and size'],
       ['Water', 'flood situation', 'water level, current, flow speed, water temperature, satellite'],
-      ['Weather', '7 days, pressure 24 h', '14 days, pressure 3 days, wind onto the bank'],
+      ['Weather', '7 days, pressure 24 h', '14 days, pressure 3 days, rain 2 h, wind trend, wind onto the bank'],
+      ['Rain radar', '–', 'radar on the map + rain alert during a trip'],
+      ['Widgets', 'bite index, pressure, wind, crew', '+ water temperature, pressure 3 days'],
       ['Water map', 'your home country + border waters', 'all 14 countries'],
       ['Trips with route', 'route of the last 30 days', 'all trips forever'],
       ['Catch log', 'all catches, details 30 days', 'all details + detailed statistics'],
       ['Catch photo', 'no self-timer, with watermark', 'self-timer, no watermark, photo protection'],
-      ['Planning', '3 spots, 1 fishing day, 1 permit, 1 packing template', 'unlimited + reminders'],
-      ['Alerts', 'thunderstorm and gale', 'pressure change, rain, sun times'],
-      ['Crews', 'join, share 3 catches a month', 'start crews, share without limit'],
+      ['Planning', 'calendar, 3 spots, 1 fishing day, 1 permit, 1 packing template', 'unlimited + reminders'],
+      ['Alerts', 'thunderstorm and gale', 'pressure change, rain, wind onto the bank, best bite time, sun times'],
+      ['Crews', 'join, crew chat, share 3 catches a month', 'start crews, share without limit'],
       ['Backup', 'as a file', 'automatic cloud backup'],
-      ['Always free', 'log catches, closed-season warning, red light, lure guide, 11 languages', '✓'],
+      ['Always free', 'log catches, closed-season warning, night light, scan GPS numbers, lure guide, 11 languages', '✓'],
     ],
-    stand: 'As of November 2026 – the exact split may still change slightly before the launch.',
+    stand: 'As of December 2026 – the exact split may still change slightly before the launch.',
   },
 };
 
