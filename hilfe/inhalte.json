@@ -1475,11 +1475,11 @@
    ],
    "de": {
     "f": "Wo liegen meine Daten?",
-    "a": "Alles, was du einträgst, liegt auf deinem Handy. Nur wenn du ein Konto nutzt (Crews, Cloud-Sicherung) oder die anonyme Statistik einschaltest, kommt etwas auf unseren Server: Supabase in einem Rechenzentrum in Irland (EU)."
+    "a": "Alles, was du einträgst, liegt auf deinem Handy. Nur wenn du ein Konto nutzt (Crews, Cloud-Sicherung) oder die anonyme Statistik einschaltest, kommt etwas auf unseren Server: Supabase in einem Rechenzentrum in Frankfurt (Deutschland)."
    },
    "en": {
     "f": "Where is my data stored?",
-    "a": "Everything you enter is stored on your phone. Only if you use an account (crews, cloud backup) or turn on the anonymous statistics does anything reach our server: Supabase in a data centre in Ireland (EU)."
+    "a": "Everything you enter is stored on your phone. Only if you use an account (crews, cloud backup) or turn on the anonymous statistics does anything reach our server: Supabase in a data centre in Frankfurt (Germany)."
    }
   },
   {
