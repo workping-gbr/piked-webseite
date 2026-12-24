@@ -890,21 +890,23 @@
    "status": "ok",
    "de": {
     "titel": "Rotlicht und Design",
-    "was": "Rotlicht färbt die ganze App rot auf schwarz, damit du in der Dämmerung nicht geblendet wirst. Dazu Dunkel, Hell oder wie das Handy.",
+    "was": "Rotlicht färbt die ganze App rot auf schwarz, damit du in der Dämmerung nicht geblendet wirst – wenn du magst, auch grün oder bernstein. Dazu Dunkel, Hell oder wie das Handy.",
     "schritte": [
      "Mehr → Einstellungen → Rotlicht: aus, nachts automatisch oder immer.",
+     "Darunter die Farbe wählen: Rot, Grün oder Bernstein.",
      "Design: Dunkel, Hell oder wie Handy."
     ],
-    "tipp": "Nachts automatisch schaltet zur Dämmerung um."
+    "tipp": "Rot schont die Augen nachts am besten. Den Mond-Knopf oben lange drücken, um die Farbe zu wechseln."
    },
    "en": {
     "titel": "Red light and design",
-    "was": "Red light turns the whole app red on black so you are not dazzled at dusk. Plus dark, light or like the phone.",
+    "was": "Red light turns the whole app red on black so you are not dazzled at dusk – or green or amber if you prefer. Plus dark, light or like the phone.",
     "schritte": [
      "More → Settings → Red light: off, automatic at night or always.",
+     "Below that, pick the colour: red, green or amber.",
      "Design: dark, light or like the phone."
     ],
-    "tipp": "Automatic at night switches at dusk."
+    "tipp": "Red is easiest on your eyes at night. Long-press the moon button at the top to change the colour."
    }
   },
   {

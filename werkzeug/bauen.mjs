@@ -310,7 +310,7 @@ const START = {
 
     nacht: {
       titel: 'Gemacht fürs Wasser.',
-      text: 'Nachtlicht: die ganze App in Rot, Grün oder Bernstein auf Schwarz, damit du in der Dämmerung und nachts nicht geblendet wirst. Auf Wunsch schaltet PikeD bei Sonnenuntergang von selbst um. Tagsüber wählst du dunkel oder hell.',
+      text: 'Rotlicht-Modus: die ganze App in Rot auf Schwarz – wenn du magst, auch in Grün oder Bernstein –, damit du in der Dämmerung und nachts nicht geblendet wirst. Auf Wunsch schaltet PikeD bei Sonnenuntergang von selbst um. Tagsüber wählst du dunkel oder hell.',
       probier: 'Probier es hier auf der Seite aus',
       an: 'Rotlicht ist an. Noch mal tippen zum Ausschalten.',
       punkte: [
@@ -435,7 +435,7 @@ const START = {
 
     nacht: {
       titel: 'Made for the water.',
-      text: 'Night light: the whole app in red, green or amber on black, so you are not dazzled at dusk and at night. If you like, PikeD switches automatically at sunset. By day you choose dark or light.',
+      text: 'Red-light mode: the whole app in red on black – or in green or amber if you prefer – so you are not dazzled at dusk and at night. If you like, PikeD switches automatically at sunset. By day you choose dark or light.',
       probier: 'Try it here on this page',
       an: 'Red light is on. Tap again to switch it off.',
       punkte: [
@@ -710,7 +710,7 @@ const PREISE = {
       ['Hinweise', 'Gewitter und Sturm', 'Luftdruck-Umschwung, Regen, Wind aufs Ufer, beste Beißzeit, Sonnenzeiten'],
       ['Crews', 'beitreten, Crew-Chat, 3 Fänge im Monat teilen', 'gründen, unbegrenzt teilen'],
       ['Sicherung', 'als Datei', 'automatische Cloud-Sicherung'],
-      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Nachtlicht, GPS-Zahlen scannen, Köder-Lexikon, 11 Sprachen', '✓'],
+      ['Immer kostenlos', 'Fänge eintragen, Schonzeit-Warnung, Rotlicht, GPS-Zahlen scannen, Köder-Lexikon, 11 Sprachen', '✓'],
     ],
     stand: 'Stand Dezember 2026 – die genaue Aufteilung kann sich bis zum Start noch leicht ändern.',
   },
@@ -735,7 +735,7 @@ const PREISE = {
       ['Alerts', 'thunderstorm and gale', 'pressure change, rain, wind onto the bank, best bite time, sun times'],
       ['Crews', 'join, crew chat, share 3 catches a month', 'start crews, share without limit'],
       ['Backup', 'as a file', 'automatic cloud backup'],
-      ['Always free', 'log catches, closed-season warning, night light, scan GPS numbers, lure guide, 11 languages', '✓'],
+      ['Always free', 'log catches, closed-season warning, red light, scan GPS numbers, lure guide, 11 languages', '✓'],
     ],
     stand: 'As of December 2026 – the exact split may still change slightly before the launch.',
   },
